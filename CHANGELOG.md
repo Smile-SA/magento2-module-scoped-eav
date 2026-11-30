@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [1.3.11] - Unreleased
+## [1.3.11] - 2026-11-30
 [1.3.11]: https://github.com/Smile-SA/magento2-module-scoped-eav/compare/1.3.10...1.3.11
 
 - Supported platforms: Magento 2.4.4 and 2.4.5 only, PHP 8.1
